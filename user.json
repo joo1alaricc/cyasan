@@ -1,13 +1,7 @@
 {
   "Creator": "BryanDev.",
-  "Access": [ 
-    {
-      "bryan": {
-      "password": "bryan1212"}
-    },
-    {
-      "jovian": {
-      "password": "jovian1212" }
-    }
-  ]
+  "Access": {
+    "bryan": { "password": "bryan1212" },
+    "jovian": { "password": "jovian1212" }
+  }
 }
