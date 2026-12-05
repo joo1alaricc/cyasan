@@ -1,15 +1,21 @@
 {
   "Creator": "BryanDev.",
   "Session": {
-    "bryan": {
-      "number": ["6282245682288"],
+    "bryan": [
+      "6282245682288": {
       "total_connect": 18,
       "last_connect": 1786440138750
-    },
-    "devan": {
-      "number": ["6283878301449","6285878301449"],
+      }
+    ],
+    "devan": [
+      "6283878301449": {
       "total_connect": 29,
       "last_connect": 1786440138750
-    }
+      },
+      "6283877220173": {
+      "total_connect": 90,
+      "last_connect": 1786440138750
+      }
+    ]
   }
 }
